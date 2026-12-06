@@ -142,8 +142,8 @@ const skills = [
         glyph: "M132 168h76l48 28 48-28h76v168h-76l-48 28-48-28h-76zM256 196v168M156 224h56M300 224h56M156 272h56M300 272h56",
         longTitle: "LibraryThing Catalog Maintenance",
         name: "librarything-catalog-maintenance",
-        prompt: "Use $librarything-catalog-maintenance to check these LibraryThing works or authors and verify any requested catalog changes.",
-        shortDescription: "Combine works and resolve author identities",
+        prompt: "Use $librarything-catalog-maintenance to review these LibraryThing records offline and prepare verified catalog steps.",
+        shortDescription: "Audit catalogs and guide shared metadata edits",
         shortTitle: "LT",
     },
     {

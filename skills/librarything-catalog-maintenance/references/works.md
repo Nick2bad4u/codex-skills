@@ -1,5 +1,7 @@
 # Work Combinations and Separations
 
+The member performs these site steps. For an offline assessment, use their edition screenshots, book evidence, and links to prepare the decision and readback checklist.
+
 ## Decide whether the works match
 
 - Compare the original or alternate titles, credited authors, language, edition statements, and contents or volume statements. Use title and copyright pages, publisher records, and reliable library catalogs where identity is unclear. Treat a shared ISBN or a LibraryThing suggestion as evidence that needs corroboration when details conflict. Report a suspect row discovered during a combination audit. Change its membership only when separation is within the requested scope.
@@ -8,15 +10,15 @@
 
 ## Combine works
 
-1. Open the exact work pages. Check **Editions** for the matching potential combination. Other routes include **Combine/separate works** from an author page and **Add work to Workbench** in the work's Helper Hub. Use the Workbench when the intended works do not appear together in the other controls.
+1. Have the member open the exact work pages. Check **Editions** for the matching potential combination. Other routes include **Combine/separate works** from an author page and **Add work to Workbench** in the work's Helper Hub. Use the Workbench when the intended works do not appear together in the other controls.
 2. Check each selected work against the recorded IDs on the review screen. The Workbench can contain unrelated items from earlier tasks. Select only the approved matches.
-3. Submit once and reload the result. Record the surviving work URL because a work ID may change. Verify that the intended editions now appear together and any affected member book still points to the correct work.
+3. Have the member submit once and reload the result. Record the surviving work URL because a work ID may change. Verify that the intended editions now appear together and any affected member book still points to the correct work.
 
 ## Separate editions
 
-1. Open **Editions** on the containing work and identify the affected row by the displayed title, attribution, ISBN, and copy count. One row can represent multiple members' records. If a row mixes copies you cannot distinguish and only one should move, stop before separating it.
-2. Use the row's separate action and check its scope. Verify the old work still contains the intended rows and the separated rows appear under the resulting work. If the selected rows belong to an existing work, verify that destination independently before any in-scope combination.
-3. If the work or row is blocked by LibraryThing, or the evidence still conflicts, report the affected links and evidence. Point the user to the [LibraryThing Combiners group](https://www.librarything.com/ngroups/460/Combiners%21) for unresolved shared catalog cases.
+1. Have the member open **Editions** on the containing work and identify the affected row by the displayed title, attribution, ISBN, and copy count. One row can represent multiple members' records. If a row mixes copies you cannot distinguish and only one should move, stop before separating it.
+2. Have the member use the row's separate action after reviewing its scope. Verify the old work still contains the intended rows and the separated rows appear under the resulting work. If the selected rows belong to an existing work, verify that destination independently before any in-scope combination.
+3. If LibraryThing blocks a combination, record the warning and the links to the affected works. Skipping a suggested match is different from applying a shared **Never combine** decision. Use separation or blocking controls only where the exact records and intended scope are supported. Point the user to the [LibraryThing Combiners group](https://www.librarything.com/ngroups/460/Combiners%21) for unresolved shared catalog cases.
 
 ## Sources
 

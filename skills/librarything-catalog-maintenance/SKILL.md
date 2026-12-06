@@ -1,27 +1,31 @@
 ---
 name: librarything-catalog-maintenance
-description: Audit or edit a LibraryThing catalog, combine or separate works and editions, combine or split author pages, resolve aliases and contributor roles, and verify lists or cover and spine uploads.
+description: Guide LibraryThing cataloging, imports, exports, cover and spine photos, collections, lists, and shared metadata. Use for offline audits or when the member needs to combine or separate works, editions, or author pages.
 ---
 
 # LibraryThing Catalog Maintenance
 
+## Access and publication
+
+LibraryThing's [Terms of Service](https://www.librarything.com/privacy) restrict automated access to LibraryThing and TinyCat. The member operates the website. Use a programmatic interface only when LibraryThing expressly authorizes the exact operation, or when its written permission covers it. An account sign-in, available browser tool, or user request does not supply that permission. This applies to read-only queries, bulk extraction, and edits, including through browser automation or third-party services.
+
+Work offline from the member's own export, screenshots, receipts, and photographs. Prepare a reviewed change list, bibliographic fields, image crops, or an import file the member can inspect and use. Give manual steps for shared changes and use a member-supplied readback to verify results. [Access, discovery, and community](references/access-and-community.md) covers interfaces, social features, and content restrictions.
+
 ## Choose the scope
 
-- **Your copy** is the member's book record. Edit its edition information, contributors, barcode, tags, comments, and selected images through the catalog record.
-- **A work** groups copies of the same underlying book. Combining works and separating edition rows affect the shared catalog. Read [Work combinations and separations](references/works.md) for those actions or for suspected duplicate works.
-- **An author page** is shared. Combining name variants, separating a miscombined name, dividing a shared name, and aliasing a division have different effects. Read [Author combinations and divisions](references/authors.md) before changing them.
-- **Lists** group works by a theme. **Series** record a publication or recognized series relationship. Use a list for a thematic reference collection.
+| Task                                                                   | Reference                                                           |
+| ---------------------------------------------------------------------- | ------------------------------------------------------------------- |
+| Add, edit, organize, audit, export, or move personal records           | [Member catalog and data portability](references/member-catalog.md) |
+| Match, prepare, and select cover or spine images                       | [Covers and Shelf Read](references/covers-and-spines.md)            |
+| Choose lists, series, awards, related works, tags, or Common Knowledge | [Lists and shared metadata](references/shared-metadata.md)          |
+| Diagnose or guide combining works or separating edition rows           | [Work combinations and separations](references/works.md)            |
+| Diagnose author variants, homonyms, aliases, and contributor credits   | [Author combinations and divisions](references/authors.md)          |
+
+A **member book** is one catalog entry. A **work** groups the copies that represent the same underlying book. Its edition rows can represent more than one member's copy. Author pages, series, and Common Knowledge are shared. Tell the member which scope a proposed action affects before recommending it.
 
 ## Establish and verify the target
 
-1. Use a connected LibraryThing integration if it supports the operation. Otherwise use the current LibraryThing UI in the authorized browser session. Confirm the account for edits and reopen stale links or controls through the site.
-2. Record the live book, work, or author links and the evidence for each requested change. Compare the relevant edition rows, contents, or bibliographies. Prior results and search suggestions can locate candidates.
-3. Keep an audit or recommendation read-only. Apply a shared change when the request authorizes that kind of change and the evidence resolves the exact targets. A personal catalog edit does not authorize a shared change.
-4. Verify the selected targets at submission. After a timeout, check the destination and source pages before retrying. Report the resulting links, the evidence that the change persisted, and any candidates that still need evidence.
-
-## Maintain member records and lists
-
-- For a collection-wide request, inventory the selected collection including all pages. Reconcile the final work or book IDs against that inventory.
-- Match each photographed or ordered copy by title, author, volume, ISBN and edition or printing statement. Preserve data supported by the copy and distinguish seller statements from observed condition. Read back saved fields from the member's book details.
-- Enter the observed copy barcode under **Copies** when supplied. Keep any price add-on separate. Preserve originals when archiving photos, and upload only the requested crops. Verify the selected cover or spine after saving. For Shelf Read, check each matched work and selected image before saving.
-- When using a list's bulk add tool, match the proposed works to the intended work IDs before accepting. Verify membership from the saved list after reload.
+1. Write down the intended member book, work, edition row, or author links from the evidence. Reconcile title, contributors, volume, contents, or exact copy information as appropriate. Keep a title or ISBN match provisional when the evidence conflicts.
+2. Give each proposed change an evidence source and a verification step. A catalog-wide audit uses the complete export for the chosen scope, with missing or ambiguous rows kept on the worklist.
+3. Ask for a focused before-and-after screenshot or export when the result cannot be verified from authorized access. Describe a change as applied only when the readback shows it. For a merge or split, record the resulting IDs and relevant memberships because work links can change.
+4. Treat AI-created bibliographic material separately from reviews, summaries, author images, and social activity. Keep private evidence out of public/shared fields and use the community guidance before recommending a publication step.

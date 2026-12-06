@@ -115,8 +115,15 @@ SKILL_CONTRACTS: dict[str, SkillContract] = {
     ),
     "librarything-catalog-maintenance": SkillContract(
         description_terms=("LibraryThing", "combine", "separate", "author pages"),
-        sections=("Choose the scope", "Establish and verify the target", "Maintain member records and lists"),
-        resources=("references/works.md", "references/authors.md"),
+        sections=("Access and publication", "Choose the scope", "Establish and verify the target"),
+        resources=(
+            "references/access-and-community.md",
+            "references/authors.md",
+            "references/covers-and-spines.md",
+            "references/member-catalog.md",
+            "references/shared-metadata.md",
+            "references/works.md",
+        ),
     ),
     "lint-cleanup": SkillContract(
         description_terms=("lint", "suppressions", "root cause"),

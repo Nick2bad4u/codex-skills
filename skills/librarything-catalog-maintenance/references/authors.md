@@ -1,5 +1,7 @@
 # Author Combinations and Divisions
 
+The member performs these site steps. Use their author and work screenshots to prepare the proposed mapping and verify its result.
+
 ## Build an identity match
 
 Compare the author URLs, credited works, names and dates, and any existing name combinations, divisions, or aliases. Prefer title-page credits, publisher biographies, and library authority records. Matching titles or topics are leads. Verify credits independently before deciding that matching records identify the same author. A coauthor, translator, editor, or illustrator may need a contributor correction on one work or one member's copy.
@@ -17,8 +19,8 @@ Compare the author URLs, credited works, names and dates, and any existing name 
 ## Verify the effect
 
 1. Record affected author URLs and work IDs before editing. On a divided page record which divisions currently contain the target works and where existing aliases point.
-2. Verify the selected name or division in the live form. Avoid moving unresolved works or applying a division-wide change to a single miscredited work. If the relevant work does not appear in the division editor, check its main versus secondary author attribution on the work page.
-3. After saving, reopen the author pages and affected work pages. Verify the intended name variants, works, divisions or aliases and check an unaffected division or work when one is available. Report the resulting links and any attribution still unresolved.
+2. Have the member verify the selected name or division in the form before saving. Avoid moving unresolved works or applying a division-wide change to a single miscredited work. If the relevant work does not appear in the division editor, check its main versus secondary author attribution on the work page.
+3. Ask the member to reopen the author pages and affected work pages after saving. Verify the intended name variants, works, divisions or aliases and check an unaffected division or work when one is available. Report the resulting links and any attribution still unresolved.
 
 ## Sources
 
