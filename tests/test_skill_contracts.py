@@ -113,6 +113,11 @@ SKILL_CONTRACTS: dict[str, SkillContract] = {
             "scripts/manage_google_tag_manager.py",
         ),
     ),
+    "librarything-catalog-maintenance": SkillContract(
+        description_terms=("LibraryThing", "combine", "separate", "author pages"),
+        sections=("Choose the scope", "Establish and verify the target", "Maintain member records and lists"),
+        resources=("references/works.md", "references/authors.md"),
+    ),
     "lint-cleanup": SkillContract(
         description_terms=("lint", "suppressions", "root cause"),
         sections=("Workflow", "ESLint Disable Cleanup", "Output"),

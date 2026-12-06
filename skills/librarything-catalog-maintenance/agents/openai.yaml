@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=https://www.schemastore.org/codex-skill-metadata.json
+interface:
+    brand_color: "#794A40"
+    default_prompt: "Use $librarything-catalog-maintenance to check these LibraryThing works or authors and verify any requested catalog changes."
+    display_name: "LibraryThing Catalog Maintenance"
+    icon_large: "./assets/librarything-catalog-maintenance.svg"
+    icon_small: "./assets/librarything-catalog-maintenance-small.svg"
+    short_description: "Combine works and resolve author identities"
+
+policy:
+    allow_implicit_invocation: true

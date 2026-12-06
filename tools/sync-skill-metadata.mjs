@@ -137,6 +137,16 @@ const skills = [
         shortTitle: "GTM",
     },
     {
+        accent: "#794A40",
+        displayName: "LibraryThing Catalog Maintenance",
+        glyph: "M132 168h76l48 28 48-28h76v168h-76l-48 28-48-28h-76zM256 196v168M156 224h56M300 224h56M156 272h56M300 272h56",
+        longTitle: "LibraryThing Catalog Maintenance",
+        name: "librarything-catalog-maintenance",
+        prompt: "Use $librarything-catalog-maintenance to check these LibraryThing works or authors and verify any requested catalog changes.",
+        shortDescription: "Combine works and resolve author identities",
+        shortTitle: "LT",
+    },
+    {
         accent: "#e2e616",
         displayName: "Lint Cleanup",
         glyph: "M160 160h192M160 224h152M160 288h192M184 360l48 48 96-112",
