@@ -1,6 +1,6 @@
 # Member Catalog and Data Portability
 
-The member operates the website. Prepare changes from their copy evidence and compare their readback with the proposed changes.
+The member operates the website. Prepare changes from their copy evidence and compare their readback with the proposed changes. For full-page audits or cleanup, use the [research checklist](research-and-enrichment.md) and the [personal tag guide](personal-tags.md).
 
 ## Add or reconcile a book
 

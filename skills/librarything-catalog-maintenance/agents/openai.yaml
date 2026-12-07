@@ -1,11 +1,11 @@
 # yaml-language-server: $schema=https://www.schemastore.org/codex-skill-metadata.json
 interface:
     brand_color: "#794A40"
-    default_prompt: "Use $librarything-catalog-maintenance to review these LibraryThing records offline and prepare verified catalog steps."
+    default_prompt: "Use $librarything-catalog-maintenance to research missing LibraryThing fields and review personal tags offline."
     display_name: "LibraryThing Catalog Maintenance"
     icon_large: "./assets/librarything-catalog-maintenance.svg"
     icon_small: "./assets/librarything-catalog-maintenance-small.svg"
-    short_description: "Audit catalogs and guide shared metadata edits"
+    short_description: "Research catalog fields and normalize tags"
 
 policy:
     allow_implicit_invocation: true
